@@ -1,5 +1,12 @@
 # Changelog
 
+## [21.1.0](https://github.com/zakodium/eslint-config/compare/v21.0.0...v21.1.0) (2026-11-30)
+
+
+### Features
+
+* add react-a11y export ([#65](https://github.com/zakodium/eslint-config/issues/65)) ([235d0d5](https://github.com/zakodium/eslint-config/commit/235d0d5e4072d44937ca86b67cbfaa17f2f1814f))
+
 ## [21.0.0](https://github.com/zakodium/eslint-config/compare/v20.1.0...v21.0.0) (2026-09-23)
 
 
